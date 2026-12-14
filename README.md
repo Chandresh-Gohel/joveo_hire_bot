@@ -42,7 +42,7 @@ pytest -q
 python scripts/make_samples.py
 ```
 
-I used `gpt-4o-mini` as default because it's cheap. Any OpenAI chat model works. Anthropic also works if you set `ANTHROPIC_API_KEY` instead, and Groq works with `GROQ_API_KEY` (free at console.groq.com, default model `llama-3.3-70b-versatile` — the web UI has a sidebar to paste keys and pick provider without touching `.env`). Set `LLM_MODEL` to change it, or `LLM_PROVIDER=groq` to force Groq.
+I used GROQ as default because it's available for developers. Any OpenAI chat model works. Anthropic also works if you set `ANTHROPIC_API_KEY` instead, and Groq works with `GROQ_API_KEY` (free at console.groq.com, default model `llama-3.3-70b-versatile` — the web UI has a sidebar to paste keys and pick provider without touching `.env`). Set `LLM_MODEL` to change it, or `LLM_PROVIDER=groq` to force Groq.
 
 Deploy: there's a `Dockerfile` and `render.yaml`. I ran it locally with Streamlit; on Render/Streamlit Cloud just set the same env vars. Live link: add yours after deploying (I left it out — didn't want to push a dead URL).
 
