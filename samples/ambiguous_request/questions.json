@@ -1,0 +1,12 @@
+{
+  "questions": [
+    "'Engineer' covers a few different jobs — which one do you mean (e.g. software vs civil vs mechanical for Engineer)?",
+    "What seniority should I assume (junior / mid / senior)?",
+    "'Texas' is broad — which city/area, or whole region? And remote, on-site, or hybrid?"
+  ],
+  "answers": {
+    "'Engineer' covers a few different jobs — which one do you mean (e.g. software vs civil vs mechanical for Engineer)?": "Software engineering",
+    "What seniority should I assume (junior / mid / senior)?": "Mid-level (3-5 years)",
+    "'Texas' is broad — which city/area, or whole region? And remote, on-site, or hybrid?": "Austin, hybrid (2-3 days in office)"
+  }
+}

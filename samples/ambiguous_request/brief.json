@@ -1,0 +1,253 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "summary": "For Engineer in Texas, we analysed 40 relevant postings from 8 employers. The hiring outlook is competitive: 40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response. Advertised pay centres on USD 128,821 per year (middle 50%: USD 111,088–USD 135,532), based on the 62% of postings that disclose salary. Employers are consistently asking for Python, REST APIs, Docker, Communication; the JD should lead with those and use the title 'Software Engineer'.",
+  "insights": [
+    {
+      "text": "Demand: 40 relevant postings across 8 employers for Engineer in Texas. 11 were posted in the last 7 days and 40 in the last 30 days, so this is current demand, not stale inventory.",
+      "confidence": "High",
+      "posting_count": 40,
+      "reason": "40 postings in scope"
+    },
+    {
+      "text": "Skills: Python appears in 29 of 40 postings (72%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 29,
+      "reason": "seen in 29/40 postings (72%)"
+    },
+    {
+      "text": "Skills: REST APIs appears in 22 of 40 postings (55%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 22,
+      "reason": "seen in 22/40 postings (55%)"
+    },
+    {
+      "text": "Skills: Docker appears in 22 of 40 postings (55%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 22,
+      "reason": "seen in 22/40 postings (55%)"
+    },
+    {
+      "text": "Compensation: median advertised pay is USD 128,821 per year across the 25 postings that disclose pay (62% disclosure). The middle 50% sit between USD 111,088 and USD 135,532; offers below the median are likely to lose candidates who are comparing live adverts.",
+      "confidence": "High",
+      "posting_count": 25,
+      "reason": "seen in 25/40 postings (62%)"
+    },
+    {
+      "text": "Competition: the most active advertisers are Alamo Data Systems, TexGrid Energy, LoneStar Cloud. Together they account for 17 of 40 postings (42%), so competition is concentrated — expect overlap in candidate pools.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "employer concentration"
+    },
+    {
+      "text": "Working pattern: Remote 22, Hybrid 15, On-Site 3 (of postings that state a pattern). Match this in the advert or call out explicitly why yours differs.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "work-mode mentions"
+    },
+    {
+      "text": "Title usage: employers most often advertise this as Software Engineer, Senior Software Engineer, Software Engineer II. Using the dominant title improves search matching on job boards.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "title frequency"
+    }
+  ],
+  "recommended_title": "Software Engineer",
+  "salary_band": "USD 111,088–USD 135,532 per year (median USD 128,821)",
+  "top_skills": [
+    "Python",
+    "REST APIs",
+    "Docker",
+    "Communication",
+    "PostgreSQL",
+    "Kubernetes"
+  ],
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "median": 128821.0,
+    "p25": 111087.5,
+    "p75": 135532.0,
+    "disclosure_rate": 0.62,
+    "posting_count": 25
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response.",
+  "questions_asked": [
+    "'Engineer' covers a few different jobs — which one do you mean (e.g. software vs civil vs mechanical for Engineer)?",
+    "What seniority should I assume (junior / mid / senior)?",
+    "'Texas' is broad — which city/area, or whole region? And remote, on-site, or hybrid?"
+  ],
+  "answers_given": {
+    "'Engineer' covers a few different jobs — which one do you mean (e.g. software vs civil vs mechanical for Engineer)?": "Software engineering",
+    "What seniority should I assume (junior / mid / senior)?": "Mid-level (3-5 years)",
+    "'Texas' is broad — which city/area, or whole region? And remote, on-site, or hybrid?": "Austin, hybrid (2-3 days in office)"
+  },
+  "postings_analyzed": 40,
+  "assumptions": [
+    "fetch attempt 1: query='Software Engineer' in 'Texas' -> 40 raw, 40 after dedupe (direct tool call (no LLM key))",
+    "Jobs source(s): sample_fixture (40).",
+    "Jobs source: deterministic sample fixture (SCOUT_FORCE_MOCK or no live API reachable/keys set). Companies and adverts are illustrative sample data, not live client evidence — re-run with a JSearch (RapidAPI) key for a client-facing brief."
+  ],
+  "top_employers": [
+    "Alamo Data Systems",
+    "TexGrid Energy",
+    "LoneStar Cloud",
+    "FinCore Austin",
+    "LogiRoute Inc"
+  ],
+  "skills_breakdown": [
+    {
+      "skill": "Python",
+      "posting_count": 29,
+      "share": 0.725,
+      "confidence": "High"
+    },
+    {
+      "skill": "REST APIs",
+      "posting_count": 22,
+      "share": 0.55,
+      "confidence": "High"
+    },
+    {
+      "skill": "Docker",
+      "posting_count": 22,
+      "share": 0.55,
+      "confidence": "High"
+    },
+    {
+      "skill": "Communication",
+      "posting_count": 19,
+      "share": 0.475,
+      "confidence": "High"
+    },
+    {
+      "skill": "PostgreSQL",
+      "posting_count": 19,
+      "share": 0.475,
+      "confidence": "High"
+    },
+    {
+      "skill": "Kubernetes",
+      "posting_count": 18,
+      "share": 0.45,
+      "confidence": "High"
+    },
+    {
+      "skill": "Java",
+      "posting_count": 17,
+      "share": 0.425,
+      "confidence": "High"
+    },
+    {
+      "skill": "SQL",
+      "posting_count": 17,
+      "share": 0.425,
+      "confidence": "High"
+    }
+  ],
+  "employer_breakdown": [
+    {
+      "employer": "Alamo Data Systems",
+      "posting_count": 6,
+      "share": 0.15
+    },
+    {
+      "employer": "TexGrid Energy",
+      "posting_count": 6,
+      "share": 0.15
+    },
+    {
+      "employer": "LoneStar Cloud",
+      "posting_count": 5,
+      "share": 0.125
+    },
+    {
+      "employer": "FinCore Austin",
+      "posting_count": 5,
+      "share": 0.125
+    },
+    {
+      "employer": "LogiRoute Inc",
+      "posting_count": 5,
+      "share": 0.125
+    }
+  ],
+  "demand": {
+    "total_postings": 40,
+    "unique_employers": 8,
+    "posted_last_7d": 11,
+    "posted_last_14d": 23,
+    "posted_last_30d": 40,
+    "dated_postings": 40,
+    "work_modes": {
+      "Hybrid": 15,
+      "Remote": 22,
+      "On-Site": 3
+    },
+    "seniority_mix": {
+      "Senior": 7
+    },
+    "top_titles": [
+      "Software Engineer",
+      "Senior Software Engineer",
+      "Software Engineer II",
+      "Backend Software Engineer",
+      "Full Stack Software Engineer"
+    ]
+  },
+  "recommendations": [
+    "Advertise as 'Software Engineer' — this is the most-used title in the market sample, which helps job-board search matching.",
+    "Set the advertised band at USD 111,088–USD 135,532 per year (median USD 128,821). Aim at or above the median if the role is business-critical; the p75 level is the safer anchor for faster hiring.",
+    "Lead the JD with Python, REST APIs, Docker. Put them in the title-adjacent summary and first requirements bullets, and mirror the exact spellings used in postings.",
+    "Screen in two stages: must-haves (Python, REST APIs, Docker) at CV review, then validate depth with a practical exercise or structured questions — skill mentions in adverts show demand, not proficiency level.",
+    "State the working pattern plainly. The market norm in this sample is Remote; hiding it tends to cost applications.",
+    "Benchmark the advert against the most active employers (Alamo Data Systems, TexGrid Energy, LoneStar Cloud) — same candidate pool, so title, band and lead skills should compare favourably at a glance.",
+    "Expected difficulty: Competitive. 40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response."
+  ],
+  "risks": [
+    "This run uses the deterministic sample dataset for offline demonstration. Re-run with a live jobs API key before sharing numbers with a client."
+  ],
+  "sample_postings": [
+    {
+      "title": "Software Engineer",
+      "company": "LoneStar Cloud",
+      "location": "Austin, TX",
+      "url": "https://example.com/jobs/59392",
+      "posted_at": "2026-12-10",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "FinCore Austin",
+      "location": "Austin, TX (Hybrid)",
+      "url": "https://example.com/jobs/61528",
+      "posted_at": "2026-12-08",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Software Engineer II",
+      "company": "HillCountry Robotics",
+      "location": "Dallas, TX",
+      "url": "https://example.com/jobs/10216",
+      "posted_at": "2026-11-28",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Backend Software Engineer",
+      "company": "Austin Health Systems",
+      "location": "Houston, TX",
+      "url": "https://example.com/jobs/85074",
+      "posted_at": "2026-11-29",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "LogiRoute Inc",
+      "location": "Texas (Remote)",
+      "url": "https://example.com/jobs/11129",
+      "posted_at": "2026-12-07",
+      "source": "sample_fixture"
+    }
+  ]
+}

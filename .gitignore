@@ -1,0 +1,9 @@
+# Keep secrets and local stuff out of git.
+.env
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.pdf
+# local runs
+.runs/

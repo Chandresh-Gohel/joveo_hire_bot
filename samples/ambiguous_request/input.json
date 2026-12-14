@@ -1,0 +1,10 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "answers": {
+    "q0": "Software engineering",
+    "q1": "Mid-level (3-5 years)",
+    "q2": "Austin, hybrid (2-3 days in office)"
+  },
+  "dataset": "deterministic sample fixture (SCOUT_FORCE_MOCK=1)"
+}

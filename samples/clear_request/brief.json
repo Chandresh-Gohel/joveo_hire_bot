@@ -1,0 +1,244 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "For Data Analyst in Bangalore, we analysed 40 relevant postings from 8 employers. The hiring outlook is competitive: 40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response. Advertised pay centres on INR 1,045,498 per year (middle 50%: INR 838,818–INR 1,307,036), based on the 65% of postings that disclose salary. Employers are consistently asking for SQL, Python, Excel, Power BI; the JD should lead with those and use the title 'Data Analyst'.",
+  "insights": [
+    {
+      "text": "Demand: 40 relevant postings across 8 employers for Data Analyst in Bangalore. 14 were posted in the last 7 days and 40 in the last 30 days, so this is current demand, not stale inventory.",
+      "confidence": "High",
+      "posting_count": 40,
+      "reason": "40 postings in scope"
+    },
+    {
+      "text": "Skills: SQL appears in 34 of 40 postings (85%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 34,
+      "reason": "seen in 34/40 postings (85%)"
+    },
+    {
+      "text": "Skills: Python appears in 28 of 40 postings (70%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 28,
+      "reason": "seen in 28/40 postings (70%)"
+    },
+    {
+      "text": "Skills: Excel appears in 27 of 40 postings (68%). This is a core requirement — put it in the first three bullet points of the JD and screen for it early.",
+      "confidence": "High",
+      "posting_count": 27,
+      "reason": "seen in 27/40 postings (68%)"
+    },
+    {
+      "text": "Compensation: median advertised pay is INR 1,045,498 per year across the 26 postings that disclose pay (65% disclosure). The middle 50% sit between INR 838,818 and INR 1,307,036; offers below the median are likely to lose candidates who are comparing live adverts.",
+      "confidence": "High",
+      "posting_count": 26,
+      "reason": "seen in 26/40 postings (65%)"
+    },
+    {
+      "text": "Competition: the most active advertisers are TravelNest India, ShopKart Retail, FinEdge Payments. Together they account for 17 of 40 postings (42%), so competition is concentrated — expect overlap in candidate pools.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "employer concentration"
+    },
+    {
+      "text": "Working pattern: Hybrid 22, On-Site 12, Remote 6 (of postings that state a pattern). Match this in the advert or call out explicitly why yours differs.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "work-mode mentions"
+    },
+    {
+      "text": "Title usage: employers most often advertise this as Data Analyst, Senior Data Analyst, Business Data Analyst. Using the dominant title improves search matching on job boards.",
+      "confidence": "Medium",
+      "posting_count": 40,
+      "reason": "title frequency"
+    }
+  ],
+  "recommended_title": "Data Analyst",
+  "salary_band": "INR 838,818–INR 1,307,036 per year (median INR 1,045,498)",
+  "top_skills": [
+    "SQL",
+    "Python",
+    "Excel",
+    "Power BI",
+    "Communication",
+    "Statistics"
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "median": 1045497.75,
+    "p25": 838817.5,
+    "p75": 1307035.5,
+    "disclosure_rate": 0.65,
+    "posting_count": 26
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response.",
+  "questions_asked": [],
+  "answers_given": {},
+  "postings_analyzed": 40,
+  "assumptions": [
+    "fetch attempt 1: query='Data Analyst' in 'Bangalore' -> 40 raw, 40 after dedupe (direct tool call (no LLM key))",
+    "Jobs source(s): sample_fixture (40).",
+    "Jobs source: deterministic sample fixture (SCOUT_FORCE_MOCK or no live API reachable/keys set). Companies and adverts are illustrative sample data, not live client evidence — re-run with a JSearch (RapidAPI) key for a client-facing brief."
+  ],
+  "top_employers": [
+    "TravelNest India",
+    "ShopKart Retail",
+    "FinEdge Payments",
+    "LearnLoop Education",
+    "FleetIQ Logistics"
+  ],
+  "skills_breakdown": [
+    {
+      "skill": "SQL",
+      "posting_count": 34,
+      "share": 0.85,
+      "confidence": "High"
+    },
+    {
+      "skill": "Python",
+      "posting_count": 28,
+      "share": 0.7,
+      "confidence": "High"
+    },
+    {
+      "skill": "Excel",
+      "posting_count": 27,
+      "share": 0.675,
+      "confidence": "High"
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 25,
+      "share": 0.625,
+      "confidence": "High"
+    },
+    {
+      "skill": "Communication",
+      "posting_count": 24,
+      "share": 0.6,
+      "confidence": "High"
+    },
+    {
+      "skill": "Statistics",
+      "posting_count": 17,
+      "share": 0.425,
+      "confidence": "High"
+    },
+    {
+      "skill": "Stakeholder Management",
+      "posting_count": 16,
+      "share": 0.4,
+      "confidence": "High"
+    },
+    {
+      "skill": "Tableau",
+      "posting_count": 14,
+      "share": 0.35,
+      "confidence": "Medium"
+    }
+  ],
+  "employer_breakdown": [
+    {
+      "employer": "TravelNest India",
+      "posting_count": 6,
+      "share": 0.15
+    },
+    {
+      "employer": "ShopKart Retail",
+      "posting_count": 6,
+      "share": 0.15
+    },
+    {
+      "employer": "FinEdge Payments",
+      "posting_count": 5,
+      "share": 0.125
+    },
+    {
+      "employer": "LearnLoop Education",
+      "posting_count": 5,
+      "share": 0.125
+    },
+    {
+      "employer": "FleetIQ Logistics",
+      "posting_count": 5,
+      "share": 0.125
+    }
+  ],
+  "demand": {
+    "total_postings": 40,
+    "unique_employers": 8,
+    "posted_last_7d": 14,
+    "posted_last_14d": 31,
+    "posted_last_30d": 40,
+    "dated_postings": 40,
+    "work_modes": {
+      "On-Site": 12,
+      "Hybrid": 22,
+      "Remote": 6
+    },
+    "seniority_mix": {
+      "Senior": 13
+    },
+    "top_titles": [
+      "Data Analyst",
+      "Senior Data Analyst",
+      "Business Data Analyst",
+      "Analytics Associate"
+    ]
+  },
+  "recommendations": [
+    "Advertise as 'Data Analyst' — this is the most-used title in the market sample, which helps job-board search matching.",
+    "Set the advertised band at INR 838,818–INR 1,307,036 per year (median INR 1,045,498). Aim at or above the median if the role is business-critical; the p75 level is the safer anchor for faster hiring.",
+    "Lead the JD with SQL, Python, Excel. Put them in the title-adjacent summary and first requirements bullets, and mirror the exact spellings used in postings.",
+    "Screen in two stages: must-haves (SQL, Python, Excel) at CV review, then validate depth with a practical exercise or structured questions — skill mentions in adverts show demand, not proficiency level.",
+    "State the working pattern plainly. The market norm in this sample is Hybrid; hiding it tends to cost applications.",
+    "Benchmark the advert against the most active employers (TravelNest India, ShopKart Retail, FinEdge Payments) — same candidate pool, so title, band and lead skills should compare favourably at a glance.",
+    "Expected difficulty: Competitive. 40 live postings across 8 employers means candidates have options; pay, title accuracy and advert quality will decide response."
+  ],
+  "risks": [
+    "This run uses the deterministic sample dataset for offline demonstration. Re-run with a live jobs API key before sharing numbers with a client."
+  ],
+  "sample_postings": [
+    {
+      "title": "Data Analyst",
+      "company": "FinEdge Payments",
+      "location": "Bangalore, Karnataka",
+      "url": "https://example.com/jobs/8517",
+      "posted_at": "2026-12-10",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "LearnLoop Education",
+      "location": "Bengaluru (Hybrid)",
+      "url": "https://example.com/jobs/86526",
+      "posted_at": "2026-12-12",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Business Data Analyst",
+      "company": "AgriSense Technologies",
+      "location": "Bangalore - Whitefield",
+      "url": "https://example.com/jobs/33025",
+      "posted_at": "2026-12-06",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "MediKart Health",
+      "location": "Bangalore - Koramangala",
+      "url": "https://example.com/jobs/27591",
+      "posted_at": "2026-12-01",
+      "source": "sample_fixture"
+    },
+    {
+      "title": "Analytics Associate",
+      "company": "FleetIQ Logistics",
+      "location": "Bangalore, Karnataka",
+      "url": "https://example.com/jobs/22459",
+      "posted_at": "2026-11-25",
+      "source": "sample_fixture"
+    }
+  ]
+}
